@@ -8,7 +8,12 @@ C:\Users\lkharaishvili>git --version
 git version 2.56.1.windows.2
 
 C:\Users\lkharaishvili>
+JavaScript Output
+
+Command: node hello.js
+
+Output:
+
 Hello, world!
 I am learning Front-End Development.
 This is my first JavaScript project!
-
